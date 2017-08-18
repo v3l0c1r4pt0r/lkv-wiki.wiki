@@ -1,0 +1,1 @@
+LKV373A is a cheap HDMI to Ethernet converter. This Wiki is about to gather all the knowledge about its internal workings.

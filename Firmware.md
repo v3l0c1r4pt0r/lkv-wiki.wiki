@@ -1,0 +1,1 @@
+Firmware file is easily identifiable by magic string at its beginning - `ITEPKG`. Therefore, firmware as a whole will be called ITEPKG throughout this Wiki.

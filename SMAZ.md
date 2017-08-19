@@ -3,3 +3,5 @@
 Container for compressed machine code. Splits data into chunks. Every chunk is compressed separately. Supposed maximum length of such chunk is 0x40000 bytes of uncompressed data.
 
 Data stored in this container are big-endian, which opposed outer containers.
+
+Few bytes at the end of this container are of unknown purpose and length. They seem to always contain zeros.

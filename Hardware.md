@@ -7,7 +7,7 @@ Chipsets
 
 ![PCB schema](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/schema.png?token=AFOV4ETqYUYg1s6-WBr3R9oSM7fbDyuJks5ZoX0ywA%3D%3D)
 
-Most important chipsets on the board are:
+Most important parts of the board are:
 * **MU1** - application processor, main processing unit
 * **U2** - encoder
 * **U9** - Ethernet chip - [`Realtek RTL8201F`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F)

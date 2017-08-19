@@ -1,0 +1,3 @@
+As noted in SMAZ container description it is likely that maximum length of compressed data is 0x40000 bytes.
+
+Compression algorithm itself is still unknown. However there were few attempts to figure it out. People on some [russian forum](https://encode.ru/threads/2777-Help-identifying-LZSS-style-firmware-compression?s=29a6954427d951706fc71a3c02c877db) suggested it is based on LZSS. There is also one [not-related container](https://github.com/v3l0c1r4pt0r/delz#technical-details), that used quite similar algorithm for compression, and is already known to use LZSS. Lot of binary ones at the end suggests that the two could be related.

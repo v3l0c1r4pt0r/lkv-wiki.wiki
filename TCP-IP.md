@@ -16,6 +16,8 @@ HTTP server
 ---
 Device has working HTTP server on standard port - **80**. It is available on its IP address **192.168.1.238**. On most firmwares, including stock it allows to only upload new firmware through its interface. It is known to have some hidden features.
 
+More info on [HTTP server](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-server) page.
+
 Port 7000
 ---
 Unknown service.

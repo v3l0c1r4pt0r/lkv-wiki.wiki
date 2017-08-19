@@ -5,7 +5,7 @@ LKV373A contains two main chipsets. They do not have any markings on top, so nob
 Chipsets
 ===
 
-![PCB schema](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/schema.png?token=AFOV4O1EWEVv29D3RxY9mqt0vhlNvTCWks5ZoGFHwA%3D%3D)
+![PCB schema](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/schema.png?token=AFOV4ETqYUYg1s6-WBr3R9oSM7fbDyuJks5ZoX0ywA%3D%3D)
 
 Most important chipsets on the board are:
 * **MU1** - application processor, main processing unit

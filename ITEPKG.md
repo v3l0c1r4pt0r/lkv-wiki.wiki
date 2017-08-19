@@ -5,4 +5,4 @@ ITEPKG firmware file is a container for three main types of objects:
 - filesystem directory, mapped later to FAT12 partition
 - filesystem ordinary file, stored in FAT12 partition
 
-Data stored in this container are all little-endian.
+Data stored in this container are all little-endian. Integrity is supposed to be checked based on checksum at the end of file.

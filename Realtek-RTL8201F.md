@@ -1,0 +1,1 @@
+Ethernet chip. Datasheet [can be found here](https://github.com/v3l0c1r4pt0r/lkv-wiki/blob/master/datasheets/rtl8201(f_fl_fn)-vb-cg_datasheet_1.4.pdf).

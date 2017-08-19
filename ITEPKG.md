@@ -4,3 +4,5 @@ ITEPKG firmware file is a container for three main types of objects:
 - [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA) blob, holding [SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ) package with machine code
 - filesystem directory, mapped later to FAT12 partition
 - filesystem ordinary file, stored in FAT12 partition
+
+Data stored in this container are all little-endian.

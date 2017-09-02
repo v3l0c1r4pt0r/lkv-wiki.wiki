@@ -53,3 +53,28 @@ Unknown UDP service.
 Port 49155
 --
 Unknown UDP service.
+
+Raw nmap output
+===
+
+TCP scan
+---
+```
+PORT     STATE SERVICE
+80/tcp   open  http
+7000/tcp open  afs3-fileserver
+7002/tcp open  afs3-prserver
+9001/tcp open  tor-orport
+```
+
+UDP scan
+---
+```
+PORT      STATE         SERVICE
+5004/udp  open|filtered avt-profile-1
+7001/udp  open|filtered afs3-callback
+7005/udp  open|filtered afs3-volser
+9002/udp  open|filtered dynamid
+49153/udp open|filtered unknown
+49155/udp open|filtered unknown
+```

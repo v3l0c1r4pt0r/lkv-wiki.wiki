@@ -11,6 +11,7 @@ LKV373A is a cheap HDMI to Ethernet converter. This Wiki is about to gather all 
 ## [SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ)
 
 # [Hardware](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware)
+## [UART](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/UART)
 ## [Realtek RTL8201F](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F)
 ## [Winbond 25Q32FVSIG](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG)
 

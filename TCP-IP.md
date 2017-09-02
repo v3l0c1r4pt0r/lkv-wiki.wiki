@@ -20,16 +20,36 @@ More info on [HTTP server](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-se
 
 Port 7000
 ---
-Unknown service.
+Unknown TCP service.
+
+Port 7001
+---
+Unknown UDP service.
 
 Port 7002
 ---
-Unknown service.
+Unknown TCP service.
+
+Port 7005
+---
+Unknown UDP service.
 
 Port 9001
 ---
-Unknown service.
+Unknown TCP service.
+
+Port 9002
+---
+Unknown UDP service.
 
 Telnet
 ---
 Available on port 9999, but only on some firmwares. Not present on stock.
+
+Port 49153
+---
+Unknown UDP service.
+
+Port 49155
+--
+Unknown UDP service.

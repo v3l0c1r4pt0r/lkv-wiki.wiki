@@ -13,4 +13,4 @@ Most important parts of the board are:
 * **U9** - Ethernet chip - [`Realtek RTL8201F`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F)
 * **U3** - SPI flash - [`Winbond 25Q32FVSIG`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG)
 * **U4** - SPI flash - [`Winbond 25Q32FVSIG`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG)
-* **J4** - UART port?
+* **J4** - [UART port](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/UART)

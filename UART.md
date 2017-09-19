@@ -2,10 +2,10 @@
 
 1. RX
 2. GND
-3. ?
-4. ?
-5. ?
-6. ?
+3. SPI MISO
+4. SPI MOSI
+5. SPI CS#
+6. SPI SCLK
 
 # Startup
 

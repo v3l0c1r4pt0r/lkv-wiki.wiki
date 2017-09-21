@@ -4,6 +4,7 @@ Architecture described below is used at least on encoder processor.
 * it is big endian
 * it has 32 general purpose registers
 * it can address offset of up to 65535 bytes around value in register
+* slots similar to MIPS present, so on jump, instruction immediately after jump is executed simultaneously
 
 # Encoding
 

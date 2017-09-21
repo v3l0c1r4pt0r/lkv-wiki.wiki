@@ -7,11 +7,29 @@ Architecture described below is used at least on encoder processor.
 
 # Encoding
 
+## R Type instruction
+
+| Opcode        | Destination  | Source | Base   | Offset  |
+| ------------- | ------------ | ------ | ------ | ------- |
+| 6 bits        | 5 bits       | 5 bits | 5 bits | 11 bits |
+
 ## I Type instruction
 
 | Opcode        | Destination  | Source | Offset  |
 | ------------- | ------------ | ------ | ------- |
 | 6 bits        | 5 bits       | 5 bits | 16 bits |
+
+## J Type instruction
+
+| Opcode        | Offset  |
+| ------------- | ------- |
+| 6 bits        | 26 bits |
+
+Jump address is computed by formula:
+```
+addr = offset * 4 + PC
+```
+where PC is program counter before execution of jump instruction
 
 # Instruction Set
 

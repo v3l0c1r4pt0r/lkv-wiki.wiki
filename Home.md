@@ -23,3 +23,4 @@ LKV373A is a cheap HDMI to Ethernet converter. This Wiki is about to gather all 
 - [danman's original post](https://blog.danman.eu/reverse-engineering-lenkeng-hdmi-over-ip-extender/)
 - [danman's second post](https://blog.danman.eu/new-version-of-lenkeng-hdmi-over-ip-extender-lkv373a/)
 - [Topic on russian forum regarding compression algorithm](https://encode.ru/threads/2777-Help-identifying-LZSS-style-firmware-compression)
+- [lkctl README - description of control protocol](https://github.com/John-K/lkctl/blob/master/Readme.md)

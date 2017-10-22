@@ -36,7 +36,7 @@ Unknown UDP service.
 
 Port 9001
 ---
-Unknown TCP service.
+**IPTV_CMD** - control service used by IPTV Control Center
 
 Port 9002
 ---

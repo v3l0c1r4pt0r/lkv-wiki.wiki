@@ -118,3 +118,6 @@ and finally is packed into 32 bits:
 | 3d     |      |                 |      | `                        ` |
 | 3e     |      |                 |      | `                        ` |
 | 3f     |      |                 |      | `                        ` |
+
+# References
+* [binutils-gdb-lkv373a/opcodes/lkv373a-dis.c:213](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a/blob/lkv373a/opcodes/lkv373a-dis.c#L213)

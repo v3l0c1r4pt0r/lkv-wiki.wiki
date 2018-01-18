@@ -6,7 +6,7 @@ LKV373A is a cheap HDMI to Ethernet converter. This Wiki is about to gather all 
 ## [80 - HTTP](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-server)
 
 # Firmware
-## [CPU](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Firmware)
+## [CPU](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/CPU-firmware)
 ### [ITEPKG](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ITEPKG)
 ### [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA)
 ### [SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ)

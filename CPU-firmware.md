@@ -24,7 +24,7 @@ ITEPKG
 - filesystem for configuration/web page
 
 # Similar Firmware
-## EXCap
+## EZCap
 Many stand-alone HDMI encoders produced by EZCAP use the IT9919 chip stand-alone, without an application processor. These firmware files closely match the Lenkeng firmware, including the presence of the `SMEDIA02` and `SMAZ` chunks:
 
 * http://www.ezcap.com/cn/download/jedi.rar

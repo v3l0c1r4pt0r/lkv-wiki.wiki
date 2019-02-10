@@ -2,9 +2,13 @@ Architecture described below is used at least on encoder processor.
 
 * single instruction is usually (always?) 32-bit wide
 * it is big endian
-* it has 32 general purpose registers
+* it has 31 general purpose registers
 * it can address offset of up to 65535 bytes around value in register
 * slots similar to MIPS present, so on jump, instruction immediately after jump is executed simultaneously
+
+# Registers
+
+There are 31 general purpose registers. `r0` is fixed to zero, and causes a crash if any non-zero value is written to it.
 
 # Encoding
 

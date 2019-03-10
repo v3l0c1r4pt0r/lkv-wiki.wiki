@@ -98,7 +98,7 @@ and finally is packed into 32 bits:
 | 25     |      |                 |      | `                        ` |
 | 26     |      |                 |      | `                        ` |
 | 27     |      |                 | I    | `                        ` |
-| 28     |      |                 |      | `                        ` |
+| 28     | addi | Add immediate           | I    | `$rt = $rs + imm          ` |
 | 29     | andi | Bitwise AND immediate   | I    | `$rt = $rs AND imm        ` |
 | 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs OR imm         ` |
 | 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs XOR imm        ` |

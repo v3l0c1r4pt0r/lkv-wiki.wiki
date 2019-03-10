@@ -65,34 +65,34 @@ and finally is packed into 32 bits:
 | 04     | jg   | Jump if greater | J    | `                        ` |
 | 05     |      |                 |      | `                        ` |
 | 06     | lh   | Load high       | I    | `$rt \|= imm             ` |
-| 07     |      |                 |      | `                        ` |
+| 07     | -    | Illegal instruction  | -  | -  |
 | 08     |      |                 | I    | `                        ` |
 | 09     |      |                 |      | `                        ` |
-| 0a     |      |                 |      | `                        ` |
-| 0b     |      |                 |      | `                        ` |
-| 0c     |      |                 |      | `                        ` |
-| 0d     |      |                 |      | `                        ` |
-| 0e     |      |                 |      | `                        ` |
-| 0f     |      |                 |      | `                        ` |
-| 10     |      |                 |      | `                        ` |
+| 0a     | -    | Illegal instruction  | -  | -  |
+| 0b     | -    | Illegal instruction  | -  | -  |
+| 0c     | -    | Illegal instruction  | -  | -  |
+| 0d     | -    | Illegal instruction  | -  | -  |
+| 0e     | -    | Illegal instruction  | -  | -  |
+| 0f     | -    | Illegal instruction  | -  | -  |
+| 10     | -    | Illegal instruction  | -  | -  |
 | 11     | ret  | Return          |      | `                        ` |
 | 12     |      |                 |      | `                        ` |
 | 13     |      |                 |      | `                        ` |
-| 14     |      |                 |      | `                        ` |
-| 15     |      |                 |      | `                        ` |
-| 16     |      |                 |      | `                        ` |
-| 17     |      |                 |      | `                        ` |
-| 18     |      |                 |      | `                        ` |
-| 19     |      |                 |      | `                        ` |
-| 1a     |      |                 |      | `                        ` |
-| 1b     |      |                 |      | `                        ` |
-| 1c     |      |                 |      | `                        ` |
-| 1d     |      |                 |      | `                        ` |
-| 1e     |      |                 |      | `                        ` |
-| 1f     |      |                 |      | `                        ` |
-| 20     |      |                 |      | `                        ` |
+| 14     | -    | Illegal instruction  | -  | -  |
+| 15     | -    | Illegal instruction  | -  | -  |
+| 16     | -    | Illegal instruction  | -  | -  |
+| 17     | -    | Illegal instruction  | -  | -  |
+| 18     | -    | Illegal instruction  | -  | -  |
+| 19     | -    | Illegal instruction  | -  | -  |
+| 1a     | -    | Illegal instruction  | -  | -  |
+| 1b     | -    | Illegal instruction  | -  | -  |
+| 1c     | -    | Illegal instruction  | -  | -  |
+| 1d     | -    | Illegal instruction  | -  | -  |
+| 1e     | -    | Illegal instruction  | -  | -  |
+| 1f     | -    | Illegal instruction  | -  | -  |
+| 20     | -    | Illegal instruction  | -  | -  |
 | 21     | lw   | Load Word       | R    | `$rt = *($rs + $rb + imm)` |
-| 22     |      |                 |      | `                        ` |
+| 22     | -    | Illegal instruction  | -  | -  |
 | 23     |      |                 |      | `                        ` |
 | 24     |      |                 |      | `                        ` |
 | 25     |      |                 |      | `                        ` |
@@ -108,20 +108,20 @@ and finally is packed into 32 bits:
 | 2f     | cmp  | Compare         | R/I  | `                        ` |
 | 30     |      |                 |      | `                        ` |
 | 31     |      |                 | R/I  | `                        ` |
-| 32     |      |                 |      | `                        ` |
-| 33     |      |                 |      | `                        ` |
-| 34     |      |                 |      | `                        ` |
+| 32     | -    | Illegal instruction  | -  | -  |
+| 33     | -    | Illegal instruction  | -  | -  |
+| 34     | -    | Illegal instruction  | -  | -  |
 | 35     | sw   | Store Word      | R    | `*($rt + $rs + imm) = $rb` |
 | 36     |      |                 | R    | `                        ` |
 | 37     |      |                 |      | `                        ` |
 | 38     |      |                 | R    | `                        ` |
 | 39     |      |                 | R    | `                        ` |
-| 3a     |      |                 |      | `                        ` |
-| 3b     |      |                 |      | `                        ` |
+| 3a     | -    | Illegal instruction  | -  | -  |
+| 3b     | -    | Illegal instruction  | -  | -  |
 | 3c     |      |                 |      | `                        ` |
-| 3d     |      |                 |      | `                        ` |
-| 3e     |      |                 |      | `                        ` |
-| 3f     |      |                 |      | `                        ` |
+| 3d     | -    | Illegal instruction  | -  | -  |
+| 3e     | -    | Illegal instruction  | -  | -  |
+| 3f     | -    | Illegal instruction  | -  | -  |
 
 # References
 * [binutils-gdb-lkv373a/opcodes/lkv373a-dis.c:213](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a/blob/lkv373a/opcodes/lkv373a-dis.c#L213)

@@ -101,7 +101,7 @@ and finally is packed into 32 bits:
 | 28     |      |                 |      | `                        ` |
 | 29     | andi | Bitwise AND immediate   | I    | `$rt = $rs AND imm        ` |
 | 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs OR imm         ` |
-| 2b     |      |                 |      | `                        ` |
+| 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs XOR imm        ` |
 | 2c     |      |                 |      | `                        ` |
 | 2d     |      |                 |      | `                        ` |
 | 2e     |      |                 |      | `                        ` |

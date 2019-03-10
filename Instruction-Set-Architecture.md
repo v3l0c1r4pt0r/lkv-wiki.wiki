@@ -97,11 +97,11 @@ and finally is packed into 32 bits:
 | 24     |      |                 |      | `                        ` |
 | 25     |      |                 |      | `                        ` |
 | 26     |      |                 |      | `                        ` |
-| 27     | addi | Add immediate           | I    | `$rt = $rs + imm          ` |
-| 28     | addi | Add immediate           | I    | `$rt = $rs + imm          ` |
-| 29     | andi | Bitwise AND immediate   | I    | `$rt = $rs AND imm        ` |
-| 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs OR imm         ` |
-| 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs XOR imm        ` |
+| 27     | addi | Add immediate           | I    | `$rt = $rs + signextend(imm)          ` |
+| 28     | addi | Add immediate           | I    | `$rt = $rs + signextend(imm)          ` |
+| 29     | andi | Bitwise AND immediate   | I    | `$rt = $rs & imm        ` |
+| 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs \| imm         ` |
+| 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs  imm        ` |
 | 2c     |      |                 |      | `                        ` |
 | 2d     |      |                 |      | `                        ` |
 | 2e     |      |                 |      | `                        ` |

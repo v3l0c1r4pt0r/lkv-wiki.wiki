@@ -104,7 +104,7 @@ and finally is packed into 32 bits:
 | 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs ^ imm        ` |
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
 | 2d     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
-| 2e     |      |                 |      | `                        ` |
+| 2e     | slli  | Shift left logical immediate  | I     | `$rt = $rs << imm[5:0]` |
 | 2f     | cmp  | Compare         | R/I  | `                        ` |
 | 30     |      |                 |      | `                        ` |
 | 31     |      |                 | R/I  | `                        ` |

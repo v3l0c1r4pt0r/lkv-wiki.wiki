@@ -103,7 +103,7 @@ and finally is packed into 32 bits:
 | 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs \| imm         ` |
 | 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs ^ signextend(imm)` |
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
-| 2d     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
+| 2d     |      |                 |      | `                        ` |
 | 2e     | slli  | Shift left logical immediate  | I     | `$rt = $rs << imm[5:0]` |
 | 2f     | cmp  | Compare         | R/I  | `                        ` |
 | 30     |      |                 | R    | `                        ` |

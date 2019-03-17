@@ -114,7 +114,7 @@ and finally is packed into 32 bits:
 | 35     | sw   | Store Word      | R    | `*($rt + $rs + imm) = $rb` |
 | 36     |      |                 | R    | `                        ` |
 | 37     |      |                 |      | `                        ` |
-| 38     |      |                 | R    | `                        ` |
+| 38     | **ext38**  | **Extended Instruction (see below)**  | R    | `ext_opcode=imm[3:0]` |
 | 39     |      |                 | R    | `                        ` |
 | 3a     | -    | Illegal instruction  | -  | -  |
 | 3b     | -    | Illegal instruction  | -  | -  |
@@ -122,6 +122,27 @@ and finally is packed into 32 bits:
 | 3d     | -    | Illegal instruction  | -  | -  |
 | 3e     | -    | Illegal instruction  | -  | -  |
 | 3f     | -    | Illegal instruction  | -  | -  |
+
+# ext38 Opcodes
+
+| Opcode | Name | Description            | Operation                  |
+| ------ | ---- | ---------------------- | -------------------------- |
+| 0      | add  | Add                    | `$rt = $rs + $rb`          |
+| 1      | or   | Bitwise OR             | `$rt = $rs \| $rb`         |
+| 2      | sub  | Subtract               | `$rt = $rs - $rb`          |
+| 3      | and  | Bitwise AND            | `$rt = $rs & $rb`          |
+| 4      |      | Bitwise OR             | `$rt = $rs \| $rb`         |
+| 5      | xor  | Bitwise XOR            | `$rt = $rs ^ $rb`          |
+| 6      | mul  | Multiply               | `$rt = $rs * $rb`          |
+| 7      | mov  | Copy Value             | `$rt = $rs`                |
+| 8      | shr  | Shift Right            | `$rt = $rs << $rb[5:0]`    |
+| 9      | div  | Divide                 | `$rt = $rs / $rb`          |
+| a      |      | Divide                 | `$rt = $rs / $rb`          |
+| b      | mov2 | Copy Value             | `$rt = $rb`                |
+| c      | movh | Copy High 16-bits      | `$rt = $rb << 16`          |
+| d      |      | Bitwise AND            | `$rt = $rs & $rb`          |
+| e      |      | Copy Value             | `$rt = $rb`                |
+| f      | cmpf | Compare and Set Flags  | ?                          |
 
 # References
 * [binutils-gdb-lkv373a/opcodes/lkv373a-dis.c:213](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a/blob/lkv373a/opcodes/lkv373a-dis.c#L213)

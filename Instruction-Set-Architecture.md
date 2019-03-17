@@ -123,7 +123,7 @@ and finally is packed into 32 bits:
 | 3e     | -    | Illegal instruction  | -  | -  |
 | 3f     | -    | Illegal instruction  | -  | -  |
 
-# ext38 Opcodes
+## ext38 Opcodes
 
 | Opcode | Name | Description            | Operation                  |
 | ------ | ---- | ---------------------- | -------------------------- |

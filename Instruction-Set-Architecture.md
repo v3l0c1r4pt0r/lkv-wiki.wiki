@@ -58,8 +58,8 @@ and finally is packed into 32 bits:
 
 | Opcode | Name | Description     | Type | Operation                  |
 | ------ | ---- | --------------- | ---- | -------------------------- |
-| 00     | jmp  | Jump            | J    | `$pc += imm * 4          ` |
-| 01     | call | Call            | J    | `                        ` |
+| 00     | jmp  | Jump            | J    | `$pc += imm * 4` |
+| 01     | call | Call            | J    | `$pc += imm * 4` |
 | 02     |      |                 |      | `                        ` |
 | 03     | j?   | Jump if ?       | J    | `                        ` |
 | 04     | jg   | Jump if greater | J    | `                        ` |

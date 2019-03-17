@@ -91,9 +91,9 @@ and finally is packed into 32 bits:
 | 1e     | -    | Illegal instruction  | -  | -  |
 | 1f     | -    | Illegal instruction  | -  | -  |
 | 20     | -    | Illegal instruction  | -  | -  |
-| 21     | lw   | Load Word       | R    | `$rt = *($rs + $rb + imm)` |
+| 21     | lw   | Load Word       | R  | `$rt = *($rs + $rb + imm)` |
 | 22     | -    | Illegal instruction  | -  | -  |
-| 23     |      |                 |      | `                        ` |
+| 23     | lb   | Load Byte       | R  | `$rt = *((uint8_t*)$rs + $rb + imm)` |
 | 24     |      |                 |      | `                        ` |
 | 25     |      |                 |      | `                        ` |
 | 26     |      |                 |      | `                        ` |

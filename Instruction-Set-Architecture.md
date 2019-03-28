@@ -133,7 +133,7 @@ and finally is packed into 32 bits:
 | 3      | and  | Bitwise AND            | `$rt = $rs & $rb`          |
 | 4      |      | Bitwise OR             | `$rt = $rs \| $rb`         |
 | 5      | xor  | Bitwise XOR            | `$rt = $rs ^ $rb`          |
-| 6      | mul  | Multiply               | `$rt = $rs * $rb`          |
+| 6      | mul  | Signed Multiply        | `$rt = $rs * $rb`          |
 | 7      | mov  | Copy Value             | `$rt = $rs`                |
 | 8      | shl  | Shift Left             | `$rt = $rs << $rb[5:0]`    |
 | 9      | div  | Divide                 | `$rt = $rs / $rb`          |
@@ -143,6 +143,8 @@ and finally is packed into 32 bits:
 | d      |      | Bitwise AND            | `$rt = $rs & $rb`          |
 | e      |      | Copy Value             | `$rt = $rb`                |
 | f      | cmpf | Compare and Set Flags  | ?                          |
+
+`0x306` is sometimes used for Signed Multiply. Does the `0x300` have some additional effect?
 
 # References
 * [binutils-gdb-lkv373a/opcodes/lkv373a-dis.c:213](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a/blob/lkv373a/opcodes/lkv373a-dis.c#L213)

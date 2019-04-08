@@ -146,5 +146,19 @@ and finally is packed into 32 bits:
 
 `0x306` is sometimes used for Signed Multiply. Does the `0x300` have some additional effect?
 
+## Comparison Instruction
+The comparison performed by `cmp` (0x2f) and `cmp2` (0x39) instructions is controlled by the lower 3-bits value in the `$rt` field of the instruction i.e. bits `[24:21]`.
+
+| `$rt`  | Comparison                |
+| ------ | ------------------------- |
+| 0      | `imm or $rb == $rs`       |
+| 1      | `imm or $rb != $rs`       |
+| 2      | `imm or $rb < $rs`        |
+| 3      | `imm or $rb <= $rs`       |
+| 4      | `imm or $rb > $rs`        |
+| 5      | `imm or $rb >= $rs`       |
+| 6      | `false`                   |
+| 7      | `false`                   |
+
 # References
 * [binutils-gdb-lkv373a/opcodes/lkv373a-dis.c:213](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a/blob/lkv373a/opcodes/lkv373a-dis.c#L213)

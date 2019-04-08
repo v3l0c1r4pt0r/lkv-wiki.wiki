@@ -115,7 +115,7 @@ and finally is packed into 32 bits:
 | 36     |      |                 | R    | `                        ` |
 | 37     |      |                 |      | `                        ` |
 | 38     | **ext38**  | **Extended Instruction (see below)**  | R    | `ext_opcode=imm[3:0]` |
-| 39     |      |                 | R    | `                        ` |
+| 39     | cmp? | Comparison?          | R    | `                        ` |
 | 3a     | -    | Illegal instruction  | -  | -  |
 | 3b     | -    | Illegal instruction  | -  | -  |
 | 3c     |      |                 |      | `                        ` |

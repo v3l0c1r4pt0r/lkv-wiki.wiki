@@ -105,7 +105,7 @@ and finally is packed into 32 bits:
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
 | 2d     |      |                 |      | `                        ` |
 | 2e     | slli  | Shift left logical immediate  | I     | `$rt = $rs << imm[5:0]` |
-| 2f     | cmp  | Compare         | I  | Compare `$rs` to `imm` |
+| 2f     | cmp  | Compare register to immediate         | I  | Compare `$rs` to `imm` |
 | 30     |      |                 | R    | `                        ` |
 | 31     |      |                 | R/I  | `                        ` |
 | 32     | -    | Illegal instruction  | -  | -  |

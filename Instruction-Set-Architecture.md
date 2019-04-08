@@ -61,8 +61,8 @@ and finally is packed into 32 bits:
 | 00     | jmp  | Jump            | J    | `$pc += imm * 4` |
 | 01     | call | Call            | J    | `$pc += imm * 4` |
 | 02     |      |                 |      | `                        ` |
-| 03     | j?   | Jump if ?       | J    | `                        ` |
-| 04     | jg   | Jump if greater | J    | `                        ` |
+| 03     | jge  | Jump if greater-than or equal       | J    | |
+| 04     | jg   | Jump if greater | J    | |
 | 05     |      |                 |      | `                        ` |
 | 06     | lh   | Load high       | I    | `$rt \|= imm             ` |
 | 07     | -    | Illegal instruction  | -  | -  |

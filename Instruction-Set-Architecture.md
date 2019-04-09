@@ -111,9 +111,9 @@ and finally is packed into 32 bits:
 | 32     | -    | Illegal instruction  | -  | -  |
 | 33     | -    | Illegal instruction  | -  | -  |
 | 34     | -    | Illegal instruction  | -  | -  |
-| 35     | sw   | Store Word      | R    | `*($rt + $rs + imm) = $rb` |
-| 36     |      |                 | R    | `                        ` |
-| 37     |      |                 |      | `                        ` |
+| 35     | sw   | Store Word           | R    | `*(u32*)($rt + $rs + imm) = $rb` |
+| 36     | sb   | Store Byte           | R    | `*(u8*)($rt + $rs + imm) = $rb` |
+| 37     | ss   | Store Short Word     | R    | `*(u16*)($rt + $rs + imm) = $rb` |
 | 38     | **ext38**  | **Extended Instruction (see below)**  | R    | `ext_opcode=imm[3:0]` |
 | 39     | cmp2 | Compare Two Registers          | R    | Compare `$rb` to `$rs` |
 | 3a     | -    | Illegal instruction  | -  | -  |

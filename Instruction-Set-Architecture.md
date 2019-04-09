@@ -146,8 +146,8 @@ and finally is packed into 32 bits:
 
 `0x306` is sometimes used for Signed Multiply. Does the `0x300` have some additional effect?
 
-## Comparison Instruction
-The comparison performed by `cmp` (0x2f) and `cmp2` (0x39) instructions is controlled by the lower 3-bits value in the `$rt` field of the instruction i.e. bits `[24:21]`.
+## Comparison Instructions
+The comparison performed by `cmpi` (0x2f) and `cmp` (0x39) instructions is controlled by the lower 3-bits value in the `$rt` field of the instruction i.e. bits `[24:21]`.
 
 | `$rt`  | Comparison  | Description              |
 | ------ | ------------|------------------------- |

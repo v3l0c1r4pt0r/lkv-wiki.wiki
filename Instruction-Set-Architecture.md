@@ -104,7 +104,7 @@ and finally is packed into 32 bits:
 | 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs ^ signextend(imm)` |
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
 | 2d     |      |                 |      | `                        ` |
-| 2e     | sli  | Shift logical immediate  | I     | If imm[6] is clear: `$rt = $rs << imm[5:0]`, otherwise `$rt = $rs >> imm[5:0]` |
+| 2e     | shfti | Shift by immediate  | I     | If `imm[7]` is set: `$rt = $rs ASR imm[5:0]`, otherwise if `imm[6]` is set: `$rt = $rs >> imm[5:0]`, otherwise `$rt = $rs << imm[5:0]`.  |
 | 2f     | cmpi  | Compare register to immediate         | I  | Compare `imm` to `$rs` |
 | 30     |      |                 | R    | `                        ` |
 | 31     |      |                 | R/I  | `                        ` |

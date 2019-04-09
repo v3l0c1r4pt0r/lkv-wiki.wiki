@@ -135,7 +135,7 @@ and finally is packed into 32 bits:
 | 5      | xor  | Bitwise XOR            | `$rt = $rs ^ $rb`          |
 | 6      | mul  | Signed Multiply        | `$rt = $rs * $rb`          |
 | 7      | mov  | Copy Value             | `$rt = $rs`                |
-| 8      | shl  | Shift Left             | If $rb[6] is clear: `$rt = $rs << $rb[5:0]`, otherwise `$rt = $rs >> $rb[5:0]`    |
+| 8      | shl  | Shift Left             | If `$rb[6]` is clear: `$rt = $rs << $rb[5:0]`, otherwise `$rt = $rs >> $rb[5:0]`    |
 | 9      | div  | Divide                 | `$rt = $rs / $rb`          |
 | a      |      | Divide                 | `$rt = $rs / $rb`          |
 | b      | mov2 | Copy Value             | `$rt = $rb`                |

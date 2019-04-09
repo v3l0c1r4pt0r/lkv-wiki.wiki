@@ -105,7 +105,7 @@ and finally is packed into 32 bits:
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
 | 2d     |      |                 |      | `                        ` |
 | 2e     | sli  | Shift logical immediate  | I     | If imm[6] is clear: `$rt = $rs << imm[5:0]`, otherwise `$rt = $rs >> imm[5:0]` |
-| 2f     | cmp  | Compare register to immediate         | I  | Compare `imm` to `$rs` |
+| 2f     | cmpi  | Compare register to immediate         | I  | Compare `imm` to `$rs` |
 | 30     |      |                 | R    | `                        ` |
 | 31     |      |                 | R/I  | `                        ` |
 | 32     | -    | Illegal instruction  | -  | -  |
@@ -115,7 +115,7 @@ and finally is packed into 32 bits:
 | 36     | sb   | Store Byte           | R    | `*(u8*)($rt + $rs + imm) = $rb` |
 | 37     | ss   | Store Short Word     | R    | `*(u16*)($rt + $rs + imm) = $rb` |
 | 38     | **ext38**  | **Extended Instruction (see below)**  | R    | `ext_opcode=imm[3:0]` |
-| 39     | cmp2 | Compare Two Registers          | R    | Compare `$rb` to `$rs` |
+| 39     | cmp | Compare Two Registers          | R    | Compare `$rb` to `$rs` |
 | 3a     | -    | Illegal instruction  | -  | -  |
 | 3b     | -    | Illegal instruction  | -  | -  |
 | 3c     |      |                 |      | `                        ` |

@@ -10,6 +10,8 @@ Architecture described below is used at least on encoder processor.
 
 There are 31 general purpose registers. `r0` is fixed to zero, and causes a crash if any non-zero value is written to it.
 
+`r1` is typically used as a stack-pointer.
+
 # Encoding
 
 ## R Type instruction

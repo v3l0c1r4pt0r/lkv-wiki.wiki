@@ -105,7 +105,7 @@ and finally is packed into 32 bits:
 | 2a     | ori  | Bitwise OR immediate    | I    | `$rt = $rs \| imm         ` |
 | 2b     | xori | Bitwise XOR immediate   | I    | `$rt = $rs ^ signextend(imm)` |
 | 2c     | multi | Signed multiply immediate  | I    | `$rt = $rs * imm` |
-| 2d     |      |                 | I   | `                        ` |
+| 2d     |      | Load from special register?   | I   | `                        ` |
 | 2e     | shfti | Shift by immediate  | I     | If `imm[7]` is set: `$rt = $rs ASR imm[5:0]`, otherwise if `imm[6]` is set: `$rt = $rs >> imm[5:0]`, otherwise `$rt = $rs << imm[5:0]`.  |
 | 2f     | cmpi  | Compare register to immediate         | I  | Compare `imm` to `$rs` |
 | 30     |      |                 | R    | `                        ` |

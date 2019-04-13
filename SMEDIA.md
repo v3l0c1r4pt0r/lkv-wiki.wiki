@@ -2,10 +2,11 @@ SMEDIA is easily identifiable by magic string `SMEDIA02` at its beginning. After
 
 Data stored in this container are all big-endian. It is different than in ITEPKG container.
 
-* 0x00: 8-bytes `SMEDIA02`
-* 0x08: `uint32_t main_header_address`
-* 0x0C: `uint32_t header_length`
-* 0x10: `uint32_t data_length`
+* SMEDIA header 
+    * 0x00: 8-bytes `SMEDIA02`
+    * 0x08: `uint32_t main_header_address`
+    * 0x0C: `uint32_t header_length`
+    * 0x10: `uint32_t data_length`
 * Header (`header_length`-bytes)
     * Unknown (`header_length - 8`-bytes)
         * Copyright Header

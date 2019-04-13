@@ -10,6 +10,8 @@ Data stored in this container are all big-endian. It is different than in ITEPKG
     * Unknown (`header_length - 8`-bytes)
         * Copyright Header
         * `main_header_address`: Main Header begins
+            * 0x00: Unknown
+            * 0x04: Unknown
     * `uint32_t data_checksum` - unknown checksum scheme.
     * `uint32_t total_unpacked_data_length`
 * SMAZ Compressed Data (`data_length`-bytes)

@@ -77,7 +77,7 @@ and finally is packed into 32 bits:
 | 0e     | -    | Illegal instruction  | -  | -  |
 | 0f     | -    | Illegal instruction  | -  | -  |
 | 10     | -    | Illegal instruction  | -  | -  |
-| 11     | ret  | Return          |      | `                        ` |
+| 11     | jmp  | Jump to register address  | R    | `$pc = $rb` |
 | 12     |      |                 |      | `                        ` |
 | 13     |      |                 |      | `                        ` |
 | 14     | -    | Illegal instruction  | -  | -  |

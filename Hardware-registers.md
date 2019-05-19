@@ -17,5 +17,5 @@
 
 | Address   | Name        | Description                                            |
 |-----------|-------------|--------------------------------------------------------|
-| `+0x0C`   | DATA        | Write to begin SPI transfer.                           |
-| `+0x18`   | STAT        | Status of SPI transfer.                                |
+| `+0x0C`   | `DATA`      | Write to begin SPI transfer.                           |
+| `+0x18`   | `STAT`      | Status of SPI transfer.                                |

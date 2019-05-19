@@ -8,3 +8,14 @@
 | `+0x10`   | `SRC_LEN`   | Length of source data in bytes.                        |
 | `+0x14`   | `DST_LEN`   | Length of decompressed data in bytes.                  |
 | `+0x1C`   | `STAT`      | Bit 0: 1 when decompression completes.                 |
+
+# SSP0/1
+| SSP   | Base Address  |
+|-------|---------------|
+| SSP0  | `0xDE800000`  |
+| SSP1  | `0xDE900000`  |
+
+| Address   | Name        | Description                                            |
+|-----------|-------------|--------------------------------------------------------|
+| `+0x0C`   | DATA        | Write to begin SPI transfer.                           |
+| `+0x18`   | STAT        | Status of SPI transfer.                                |

@@ -1,6 +1,6 @@
 Architecture described below is used at least on encoder processor.
 
-* single instruction is usually (always?) 32-bit wide
+* single instruction is always 32-bits wide
 * it is big endian
 * it has 31 general purpose registers
 * it can address offset of up to 65535 bytes around value in register

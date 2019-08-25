@@ -10,7 +10,7 @@ Data stored in this container are all big-endian. It is different than in ITEPKG
 * Setup Microcode (`setup_microcode_base_address`-bytes)
     * Unknown (`header_length - 8`-bytes)
         * Copyright Header
-        * System setup microcode
+        * MMP setup microcode
     * `uint32_t data_checksum` - unknown checksum scheme.
     * `uint32_t total_unpacked_data_length`
 * SMAZ Compressed Data (`data_length`-bytes)

@@ -4,15 +4,13 @@ Data stored in this container are all big-endian. It is different than in ITEPKG
 
 * SMEDIA header 
     * 0x00: 8-bytes `SMEDIA02`
-    * 0x08: `uint32_t main_header_address`
-    * 0x0C: `uint32_t header_length`
+    * 0x08: `uint32_t setup_microcode_base_address`
+    * 0x0C: `uint32_t setup_microcode_length`
     * 0x10: `uint32_t data_length`
-* Header (`header_length`-bytes)
+* Setup Microcode (`setup_microcode_base_address`-bytes)
     * Unknown (`header_length - 8`-bytes)
         * Copyright Header
-        * `main_header_address`: Main Header begins
-            * 0x00: Unknown
-            * 0x04: Unknown
+        * System setup microcode
     * `uint32_t data_checksum` - unknown checksum scheme.
     * `uint32_t total_unpacked_data_length`
 * SMAZ Compressed Data (`data_length`-bytes)

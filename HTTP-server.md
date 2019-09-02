@@ -13,3 +13,4 @@
 Commands are sent through two interfaces:
 - [`/dev/info.cgi`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/info.cgi) - for communication with application processor
 - `/dev/encinfo.cgi` - for communication with encoder
+- `/dev/edidinfo.cgi` - EDID manipulation?

@@ -1,3 +1,5 @@
+HTTP server present on device is most likely [microhttpd](https://www.gnu.org/software/libmicrohttpd/).
+
 # Page structure
 
 - `iptv_info.html` - default page, allow to upgrade firmware

@@ -1,4 +1,4 @@
-Architecture described below is used at least on encoder processor.
+Architecture described below is used at least on encoder processor. It is based on OpenRISC 1000 core (abbreviated or1k).
 
 * single instruction is always 32-bits wide
 * it is big endian

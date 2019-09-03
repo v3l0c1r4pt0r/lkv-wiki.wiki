@@ -4,5 +4,24 @@
 
 Changes MAC address to 00:11:22:33:44:55
 
+### DHCP stuff
+```?action=network&ipaddr0=&ipaddr1=&ipaddr2=&ipaddr3=&netmask0=&netmask1=&netmask2=&netmask3=&gw0=&gw1=&gw2=&gw3=&t=```
+
+### SoftAP
+```?action=softap&ssid=&password=&security=&t=```
+
+Most likely unavailable
+
+### WiFi
+```?action=wifi&ssid=&password=&security=&t=```
+
+Most likely unavailable
+
 ### Reboot device
 ```?action=reboot&reboot=Reboot```
+
+### Reset to factory defaults
+```?action=Reset&Reset=Reset```
+
+### Upgrade
+```?action=upgrade&t=```

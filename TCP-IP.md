@@ -12,11 +12,9 @@ UDP/5004: UDP/RTP video
 Video is transmitted through RTP-like protocol to broadcast. The transmission is started as soon as Ethernet is plugged in and is sent to broadcast address **239.255.42.42**. Both input and output port is **5004**. It can be received by VLC by opening network stream from:
 `udp://@239.255.42.42:5004`
 
-TCP/80: HTTP server
+[TCP/80: HTTP server](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-server)
 ---
 Device has working HTTP server on standard port - **80**. It is available on its IP address **192.168.1.238**. On most firmwares, including stock it allows to only upload new firmware through its interface. It is known to have some hidden features.
-
-More info on [HTTP server](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-server) page.
 
 TCP/7000
 ---
@@ -34,9 +32,9 @@ UDP/7005
 ---
 Unknown UDP service.
 
-TCP/9001
+[TCP/9001: IPTV_CMD](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IPTV_CMD)
 ---
-**IPTV_CMD** - control service used by IPTV Control Center
+Control service used by IPTV Control Center
 
 UDP/9002
 ---

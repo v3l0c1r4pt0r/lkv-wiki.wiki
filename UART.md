@@ -1,11 +1,13 @@
 # Pin allocations
 
-1. RX
-2. GND
-3. SPI MISO
-4. SPI MOSI
-5. SPI CS#
-6. SPI SCLK
+| No | Function |
+|----|----------|
+| 1  | RX       |
+| 2  | GND      |
+| 3  | SPI MISO |
+| 4  | SPI MOSI |
+| 5  | SPI CS#  |
+| 6  | SPI SCLK |
 
 # Startup
 

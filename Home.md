@@ -2,6 +2,10 @@ LKV373A is a cheap HDMI to Ethernet converter. This Wiki is about to gather all 
 
 ![LKV373A](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/lkv373a.png?token=AFOV4ImR4dgrNY-bEwgnisQgOoYqY_O9ks5ZoVnBwA%3D%3D)
 
+# Community
+
+There is IRC channel registered on [Freenode](ircs://chat.freenode.net:6697) for the purpose of hacking LKV373A: `#lkv373a` (thanks @FFY00 !). You could find there a small community that might be able to help.
+
 # [TCP/IP](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/TCP-IP)
 ## [80 - HTTP](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/HTTP-server)
 

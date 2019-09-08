@@ -1,3 +1,20 @@
+# Actions overview
+
+Specified as `/dev/info.cgi?action=<name>`.
+
+Action       | Brief
+-------------|-------
+network      | 
+macaddr      | 
+logout       | 
+reboot       | 
+resetsdevice | 
+videoinfo    | 
+streaminfo   | 
+uartinfo     | 
+changepwd    | 
+userlogin    | 
+
 # Requests
 ### Change MAC address
 ```?action=macaddr&macaddr0=00&macaddr1=11&macaddr2=22&macaddr3=33&macaddr4=44&macaddr5=55```

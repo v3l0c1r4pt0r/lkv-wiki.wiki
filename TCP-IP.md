@@ -26,7 +26,7 @@ Unknown UDP service.
 
 TCP/7002
 ---
-Unknown TCP service.
+EDID receiver. No further info available at the moment.
 
 UDP/7005
 ---

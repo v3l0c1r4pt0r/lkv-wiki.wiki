@@ -30,7 +30,7 @@ Unknown TCP service.
 
 UDP/7005
 ---
-Unknown UDP service.
+Something happens if you send 'M51\x12'. Not tested.
 
 [TCP/9001: IPTV_CMD](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IPTV_CMD)
 ---

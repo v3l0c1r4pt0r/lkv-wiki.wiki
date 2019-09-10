@@ -18,7 +18,7 @@ Device has working HTTP server on standard port - **80**. It is available on its
 
 TCP/7000
 ---
-Unknown TCP service.
+Unknown TCP service. Related to UART RX.
 
 UDP/7001
 ---

@@ -13,7 +13,23 @@ General header consists of:
 * **`payload`** - function dependent
 * **`checksum`** - least significant byte of sum of bytes - there are two checksums - first secures `cmd` and `len`, second the `payload`
 
-# Commands
+# Command List
+
+Value | Purpose
+------|---------
+ 0x11 | Get Video Lock
+ 0x17 | Get Baud Rate
+ 0x19 | Get IP Config
+ 0x1b | Get MAC Address
+ 0x1f | Get Name
+ 0xf0 | Reboot
+ 0xfe | Discovery
+0x109 | Get Bitrate
+0x10f | Get Version Information
+
+# Command description
+
+## 0x11
 
 # Further reading
 

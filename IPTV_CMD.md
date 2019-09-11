@@ -52,6 +52,18 @@ General header consists of:
 
 ## 0x1 - 0x2: set_dhcp()
 
+### Parameters
+
+Name | Type | Range | Meaning
+-----|------|-------|---------
+?    |      |       | 
+
+### Return value
+
+```c
+enum { fail = -1, success = 0 } retcode;
+```
+
 ## 0xd - 0xe: ?
 
 * answer payload length: 0x2

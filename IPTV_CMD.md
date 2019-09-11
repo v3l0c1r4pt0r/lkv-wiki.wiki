@@ -19,14 +19,14 @@ General header consists of:
 -------|-------------------|---------
    0x1 | set_dhcp          | 
    0x3 | set_static_ip     | 
-   0x5 |                   | Set multicast?
+   0x5 |                   | Set multicast address?
    0x7 | set_uart_baudrate | 
    0x9 | set_mac_address   | 
    0xB |                   | 
    0xD |                   | 
    0xF |                   | 
   0x11 | get_video_lock    | 
-  0x13 |                   | Get multicast?
+  0x13 |                   | Get multicast address?
   0x15 | get_dhcp          | 
   0x17 | get_uart_baudrate | 
   0x19 | get_static_ip     | 
@@ -38,9 +38,9 @@ General header consists of:
   0x25 |                   | Upgrade?
   0x27 |                   | 
   0x29 |                   | `(*)`
-  0x2b |                   | `(*)`
-  0x2d |                   | `(*)`
-  0x2f |                   | `(*)`
+  0x2b | set_company_id ?  | `(*)`
+  0x2d | get_company_id ?  | `(*)`
+  0x2f |                   | `(*)` Set multicast mode ?
   0x31 |                   | `(*)`
   0xf0 |                   | Reboot
   0xfe |                   | Discovery (second, hidden handler)

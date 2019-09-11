@@ -50,7 +50,7 @@ General header consists of:
 
 # Command description
 
-## 0x11
+## 0x1 - 0x2: set_dhcp()
 
 # Further reading
 

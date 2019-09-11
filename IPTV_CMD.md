@@ -24,7 +24,7 @@ General header consists of:
    0x9 | set_mac_address   | 
    0xB |                   | 
    0xD |                   | 
-   0xF |                   | 
+   0xF | get_hdcp          | 
   0x11 | get_video_lock    | 
   0x13 |                   | Get multicast address?
   0x15 | get_dhcp          | 
@@ -75,6 +75,15 @@ enum { fail = -1, success = 0 } retcode;
 
 * answer payload length: 0x2
 * return values: 0, 0
+
+## 0xf - 0x10: get_hdcp()
+
+### Return value
+
+```c
+enum status { off = 0, on = 1 };
+uint16_t status = (enum status) payload;
+```
 
 # Further reading
 

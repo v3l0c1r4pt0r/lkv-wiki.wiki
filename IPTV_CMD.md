@@ -15,17 +15,38 @@ General header consists of:
 
 # Command List
 
-Value | Purpose
-------|---------
- 0x11 | Get Video Lock
- 0x17 | Get Baud Rate
- 0x19 | Get IP Config
- 0x1b | Get MAC Address
- 0x1f | Get Name
- 0xf0 | Reboot
- 0xfe | Discovery
-0x109 | Get Bitrate
-0x10f | Get Version Information
+ Value | Purpose
+-------|---------
+   0x1 | 
+   0x3 | 
+   0x5 | 
+   0x7 | 
+   0x9 | 
+   0xB | 
+   0xD | 
+   0xF | 
+  0x11 | Get Video Lock
+  0x13 | 
+  0x15 | 
+  0x17 | Get Baud Rate
+  0x19 | Get IP Config
+  0x1b | Get MAC Address
+  0x1d | 
+  0x1f | Get Name
+  0x21 | 
+  0x23 | 
+  0x25 | 
+  0x27 | 
+  0xf0 | Reboot
+  0xfe | Discovery
+ 0x101 | 
+ 0x105 | 
+ 0x107 | 
+ 0x109 | Get Bitrate
+ 0x10b | 
+ 0x10d | 
+ 0x10f | Get Version Information
+0xffff | 
 
 # Command description
 

@@ -19,7 +19,7 @@ General header consists of:
 -------|-------------------|---------
    0x1 | set_dhcp          | 
    0x3 | set_static_ip     | 
-   0x5 |                   | 
+   0x5 |                   | Set multicast?
    0x7 | set_uart_baudrate | 
    0x9 | set_mac_address   | 
    0xB |                   | 

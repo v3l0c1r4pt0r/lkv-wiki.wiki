@@ -52,6 +52,11 @@ General header consists of:
 
 ## 0x1 - 0x2: set_dhcp()
 
+## 0xd - 0xe: ?
+
+* answer payload length: 0x2
+* return values: 0, 0
+
 # Further reading
 
 * [lkctl README](https://github.com/John-K/lkctl/blob/master/Readme.md)

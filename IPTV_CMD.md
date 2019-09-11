@@ -15,38 +15,38 @@ General header consists of:
 
 # Command List
 
- Value | Purpose
--------|---------
-   0x1 | 
-   0x3 | 
-   0x5 | 
-   0x7 | 
-   0x9 | 
-   0xB | 
-   0xD | 
-   0xF | 
-  0x11 | Get Video Lock
-  0x13 | 
-  0x15 | 
-  0x17 | Get Baud Rate
-  0x19 | Get IP Config
-  0x1b | Get MAC Address
-  0x1d | 
-  0x1f | Get Name
-  0x21 | 
-  0x23 | 
-  0x25 | 
-  0x27 | 
-  0xf0 | Reboot
-  0xfe | Discovery
- 0x101 | 
- 0x105 | 
- 0x107 | 
- 0x109 | Get Bitrate
- 0x10b | 
- 0x10d | 
- 0x10f | Get Version Information
-0xffff | 
+ Value | Function          | Notes
+-------|-------------------|---------
+   0x1 | set_dhcp          | 
+   0x3 | set_static_ip     | 
+   0x5 |                   | 
+   0x7 | set_uart_baudrate | 
+   0x9 | set_mac_address   | 
+   0xB |                   | 
+   0xD |                   | 
+   0xF |                   | 
+  0x11 | get_video_lock    | 
+  0x13 |                   | 
+  0x15 | get_dhcp          | 
+  0x17 | get_uart_baudrate | 
+  0x19 | get_static_ip     | 
+  0x1b | get_mac_address   | 
+  0x1d | set_device_name   | 
+  0x1f | get_device_name   | 
+  0x21 |                   | 
+  0x23 | factory_reset     | 
+  0x25 |                   | Upgrade?
+  0x27 |                   | 
+  0xf0 |                   | Reboot
+  0xfe |                   | Discovery (second, hidden handler)
+ 0x101 | set_video_bitrate | 
+ 0x105 |                   | 
+ 0x107 |                   | Set video modes?
+ 0x109 | get_video_bitrate | 
+ 0x10b |                   | 
+ 0x10d |                   | Get video modes?
+ 0x10f | get_fw_version    | 
+0xffff |                   | 
 
 # Command description
 

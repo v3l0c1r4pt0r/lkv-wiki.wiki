@@ -37,6 +37,11 @@ General header consists of:
   0x23 | factory_reset     | 
   0x25 |                   | Upgrade?
   0x27 |                   | 
+  0x29 |                   | `(*)`
+  0x2b |                   | `(*)`
+  0x2d |                   | `(*)`
+  0x2f |                   | `(*)`
+  0x31 |                   | `(*)`
   0xf0 |                   | Reboot
   0xfe |                   | Discovery (second, hidden handler)
  0x101 | set_video_bitrate | 
@@ -47,6 +52,8 @@ General header consists of:
  0x10d |                   | Get video modes?
  0x10f | get_fw_version    | 
 0xffff |                   | 
+
+`(*)` - only in IPTV firmware
 
 # Command description
 

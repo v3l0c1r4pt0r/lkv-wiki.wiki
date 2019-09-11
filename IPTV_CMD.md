@@ -26,7 +26,7 @@ General header consists of:
    0xD |                   | 
    0xF |                   | 
   0x11 | get_video_lock    | 
-  0x13 |                   | 
+  0x13 |                   | Get multicast?
   0x15 | get_dhcp          | 
   0x17 | get_uart_baudrate | 
   0x19 | get_static_ip     | 

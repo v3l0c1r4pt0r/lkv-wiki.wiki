@@ -5,7 +5,7 @@ LKV373A contains two main chipsets. They do not have any markings on top, so nob
 Chipsets
 ===
 
-![PCB schema](https://github.com/v3l0c1r4pt0r/lkv-wiki/blob/master/media/schema.png?raw=true)
+![PCB schema](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/schema.png?token=AFOV4LITeWncuR0D34DOx45XuNdLi5A3ks5ZoGEPwA%3D%3D)
 
 Most important parts of the board are:
 * **MU1** - SoC (IT985x or IT9070 chip)

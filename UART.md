@@ -1,4 +1,4 @@
-# Pin allocations
+# Pin allocations (J4 header)
 
 | No | Function |
 |----|----------|
@@ -9,7 +9,7 @@
 | 5  | SPI CS#  |
 | 6  | SPI SCLK |
 
-# Startup
+# Startup log
 
 On startup, on RX pin following data is printed:
 ```

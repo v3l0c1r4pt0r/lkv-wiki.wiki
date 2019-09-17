@@ -8,7 +8,7 @@ Chipsets
 ![PCB schema](https://github.com/v3l0c1r4pt0r/lkv-wiki/blob/master/media/schema.png?raw=true)
 
 Most important parts of the board are:
-* **MU1** - SoC (IT97x chip)
+* **MU1** - SoC (IT985x or IT9070 chip)
 * **U2** - encoder probably [`ITE9919H`](https://github.com/gyrex/CrystalVideo/tree/master/Docs/Parts/ITE%20IT9910%20(H.264%20Encoder))
 * **U9** - Ethernet chip - [`Realtek RTL8201F`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F)
 * **U3** - SPI flash - [`Winbond 25Q32FVSIG`](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG)

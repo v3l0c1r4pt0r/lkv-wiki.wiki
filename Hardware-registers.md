@@ -1,3 +1,5 @@
+# MMP (0xC0000000)
+
 # DPU (0xD0900000)
 ## SMAZ Decoder (+0x300)
 | Address   | Name        | R/W  | Description                                            |
@@ -9,7 +11,9 @@
 | `+0x14`   | `DST_LEN`   | RW   | Length of decompressed data in bytes.                  |
 | `+0x1C`   | `STAT`      | R    | `0x20084000` before decoding, `0x2007400A` during decoding, `0x2078000A` after decoding  |
 
-# SSP0/1
+# GPIO (0xDE000000)
+
+# SSP0/1 (0xDE800000)
 | SSP   | Base Address  |
 |-------|---------------|
 | SSP0  | `0xDE800000`  |

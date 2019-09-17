@@ -2,20 +2,23 @@ Firmware file is easily identifiable by magic string at its beginning - `ITEPKG`
 
 # Structure
 ```
-ITEPKG
-|- SMEDIA02
-  |- SMAZ
-    |- chunk
-|- SMEDIA02
-  |- SMAZ
-    |- chunk
-    |- chunk
-    |- (...)
-|- file
-|- dir
-|- (...)
-|- file
-|- checksum
+ ITEPKG
+ |- SMEDIA(0x0)
+ |- SMEDIA(0x80000)
+ |- Unknown(0x110000, 0x0)
+ |- File('/backdoor.html')
+ |- Dir('/backup')
+ |- Dir('/backup/B')
+ |- File('/backup/B/iptv.ini')
+ |- File('/devmode.html')
+ |- File('/info.js')
+ |- File('/iptv_info.html')
+ |- File('/jedi.rom')
+ |- File('/jquery.min.js')
+ |- File('/snapshot.jpg')
+ |- File('/user_login.html')
+ |- Unknown(0x40000, 0x0)
+ `- End
 ```
 
 # Contents

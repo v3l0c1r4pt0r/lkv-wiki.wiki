@@ -2,8 +2,7 @@
 
 LKV373A contains two main chipsets. They do not have any markings on top, so nobody knows for sure what are their names. Both of them were probably manufactured by ITE Corp. Responsibility of the first chip of TX device is likely sending UDP data to RX device, providing HTTP server and other mysterious services. The other chip is described as decoder, so almost certainly it decodes HDMI traffic, and perhaps unpacks HDCP encryption.
 
-Chipsets
-===
+# Chipsets
 
 ![PCB schema](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/master/media/schema.png?token=AFOV4LITeWncuR0D34DOx45XuNdLi5A3ks5ZoGEPwA%3D%3D)
 

@@ -1,4 +1,9 @@
 Below are tools that might be useful for analysis and hacking of the device:
-* [lkctl](https://github.com/John-K/lkctl)
-* [ittk](https://github.com/v3l0c1r4pt0r/ittk)
-* [objdump port for encoder CPU](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a)
+# [lkctl](https://github.com/John-K/lkctl)
+Meant to be interface to IPTV_CMD service
+# [ittk](https://github.com/v3l0c1r4pt0r/ittk)
+Aimed to become toolkit for handling ITE firmware images. For now allows to unpack ITEPKG container
+# [otl-lkv373a-tools](https://github.com/jhol/otl-lkv373a-tools)
+Set of small tools made by jhol to help reversing the device internals
+# [objdump port for encoder CPU](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a)
+Legacy port of objdump to LKV373A (now identified as OpenRISC 1000). Not maintained.

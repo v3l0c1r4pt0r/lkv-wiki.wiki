@@ -16,11 +16,15 @@
 # [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware Hardware]
 ## Application processor
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/FA626-core FA626 ARM core]
+### Audio RISC core
+### RISC microcontroller
 ## Encoder
-### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Instruction-Set-Architecture ISA]
-### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ABI ABI]
-### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Encoder-memory Firmware image layout]
-### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware-registers MMIO]
+### ARM core
+### RISC core
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Instruction-Set-Architecture ISA]
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ABI ABI]
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Encoder-memory Firmware image layout]
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware-registers MMIO]
 ## [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F Realtek RTL8201F]
 ## [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG Winbond 25Q32FVSIG]
 ## [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/UART UART]

@@ -4,6 +4,6 @@ Meant to be interface to IPTV_CMD service
 # [ittk](https://github.com/v3l0c1r4pt0r/ittk)
 Aimed to become toolkit for handling ITE firmware images. For now allows to unpack ITEPKG container
 # [otl-lkv373a-tools](https://github.com/jhol/otl-lkv373a-tools)
-Set of small tools made by jhol to help reversing the device internals
+Set of small tools made by jhol to help reversing the device internals. Most important here is [SMAZ decoder](https://github.com/jhol/otl-lkv373a-tools/tree/master/smazdec) that is able to decompress SMAZ blob with no errors.
 # [objdump port for encoder CPU](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a)
 Legacy port of objdump to LKV373A (now identified as OpenRISC 1000). Not maintained.

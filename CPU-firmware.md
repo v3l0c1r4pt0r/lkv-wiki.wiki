@@ -24,7 +24,9 @@ Firmware file is easily identifiable by magic string at its beginning - `ITEPKG`
 # Contents
 - bootloader in [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA)/[SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ) container. Contains program for ARM9 core
 - OS in [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA)/[SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ) container. Contains program for ARM9 core
-- filesystem for configuration/web page
+- filesystem:
+  - webpages for embedded webserver
+  - Jedi ROM in [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA)/[SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ) container. Contains code for some or1k core
 
 # Similar Firmware
 ## EZCap

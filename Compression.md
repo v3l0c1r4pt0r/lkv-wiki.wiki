@@ -1,5 +1,7 @@
 As noted in SMAZ container description it is likely that maximum length of compressed data is 0x40000 bytes.
 
-Compression algorithm itself is still unknown. However there were few attempts to figure it out. People on some [russian forum](https://encode.ru/threads/2777-Help-identifying-LZSS-style-firmware-compression?s=29a6954427d951706fc71a3c02c877db) suggested it is based on LZSS. There is also one [not-related container](https://github.com/v3l0c1r4pt0r/delz#technical-details), that used quite similar algorithm for compression, and is already known to use LZSS. Lot of binary ones at the end suggests that the two could be related.
 
-In SDK there is reference to Markus F.X.J Oberhumer's UCL (most likely NRV2E). Source code could be downloaded from [his site](http://www.oberhumer.com/opensource/ucl/). However this is still not confirmed if this is really right algorithm.
+
+In SDK there is reference to Markus F.X.J Oberhumer's UCL (most likely NRV2E). Source code could be downloaded from [his site](http://www.oberhumer.com/opensource/ucl/).
+
+The SDK also contains a reference implementation of the decoding algorithm, which has been extracted into a utility: [smazdec](https://github.com/jhol/otl-lkv373a-tools/tree/master/smazdec)

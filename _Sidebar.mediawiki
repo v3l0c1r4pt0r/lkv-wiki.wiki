@@ -15,7 +15,7 @@
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ SMAZ]
 # [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware Hardware]
 ## ITE SoC
-### IT9919-H
+### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919-H IT9919-H]
 ### IT9079
 ### IT9079-H
 ## Application processor

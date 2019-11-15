@@ -19,6 +19,10 @@ There is IRC channel registered on [Freenode](https://freenode.net/) (`ircs://ch
 ### [SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ)
 
 # [Hardware](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware)
+## ITE SoC
+### IT9919-H
+### IT9079
+### IT9079-H
 ## Application processor
 ## Encoder
 ### [Instruction Set Architecture](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Instruction-Set-Architecture)

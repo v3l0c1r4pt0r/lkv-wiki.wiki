@@ -1,13 +1,6 @@
-# Pin allocations (J4 header)
+# UART
 
-| No | Function | MU1 pin        | U2 pin         | U3 pin     | Notes
-|----|----------|----------------|----------------|------------|--------------------------------------
-| 1  | RX       | NC             | 65<br>_GPIO28_ | NC         |
-| 2  | GND      |                |                |            |
-| 3  | SPI MISO | 29<br>_ND1_    | 70<br>_GPIO3_  | 2<br>_DO_  | J4's connection goes through D20, R54
-| 4  | SPI MOSI | 28<br>_ND0_    | 69<br>_GPIO2_  | 5<br>_DI_  |
-| 5  | SPI CS#  | 18<br>_GPIO19_ | 68<br>_GPIO1_  | 1<br>_CS_  |
-| 6  | SPI SCLK | 30<br>_ND2_    | 67<br>_GPIO0_  | 6<br>_CLK_ |
+[J4](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Header-Pinouts#j4) has a pin that is connected to U2's UART.
 
 # Startup log
 

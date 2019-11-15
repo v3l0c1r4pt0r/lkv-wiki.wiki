@@ -30,6 +30,7 @@ There is IRC channel registered on [Freenode](https://freenode.net/) (`ircs://ch
 ### [Address space](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Encoder-memory)
 ### [Hardware Registers](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware-registers)
 ## [UART](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/UART)
+## [Header Pinouts](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Header-Pinouts)
 ## [Realtek RTL8201F](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Realtek-RTL8201F)
 ## [Winbond 25Q32FVSIG](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Winbond-25Q32FVSIG)
 

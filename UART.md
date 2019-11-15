@@ -1,13 +1,13 @@
 # Pin allocations (J4 header)
 
-| No | Function | MU1 pin     | U2 pin      | U3 pin  | Notes
-|----|----------|-------------|-------------|---------|--------------------------------------
-| 1  | RX       | NC          | 65 = GPIO28 | NC      |
-| 2  | GND      |             |             |         |
-| 3  | SPI MISO | 29 = ND1    | 70 = GPIO3  | 2 = DO  | J4's connection goes through D20, R54
-| 4  | SPI MOSI | 28 = ND0    | 69 = GPIO2  | 5 = DI  |
-| 5  | SPI CS#  | 18 = GPIO19 | 68 = GPIO1  | 1 = CS  |
-| 6  | SPI SCLK | 30 = ND2    | 67 = GPIO0  | 6 = CLK |
+| No | Function | MU1 pin        | U2 pin         | U3 pin     | Notes
+|----|----------|----------------|----------------|------------|--------------------------------------
+| 1  | RX       | NC             | 65<br>_GPIO28_ | NC         |
+| 2  | GND      |                |                |            |
+| 3  | SPI MISO | 29<br>_ND1_    | 70<br>_GPIO3_  | 2<br>_DO_  | J4's connection goes through D20, R54
+| 4  | SPI MOSI | 28<br>_ND0_    | 69<br>_GPIO2_  | 5<br>_DI_  |
+| 5  | SPI CS#  | 18<br>_GPIO19_ | 68<br>_GPIO1_  | 1<br>_CS_  |
+| 6  | SPI SCLK | 30<br>_ND2_    | 67<br>_GPIO0_  | 6<br>_CLK_ |
 
 # Startup log
 

@@ -6,7 +6,7 @@
 | 2  | GND      |                |                |            |
 | 3  | SPI MISO | 29<br>_ND1_    | 70<br>_GPIO3_  | 2<br>_DO_  | J4.3 is directly connected to U2.70. The connection from J4.3/U2.70 to MU1.29/U3.2 goes through R33, D20, R54
 | 4  | SPI MOSI | 28<br>_ND0_    | 69<br>_GPIO2_  | 5<br>_DI_  |
-| 5  | SPI CS#  | 18<br>_GPIO19_ | 68<br>_GPIO1_  |            | This CS and the CS used for MU1->U3 communication (MU1.16, U3.1) are tied together with 200 ohms (R31, R201). Both CS are also pulled down with a 10K resistor, so they are active by default when the board powers up.
+| 5  | SPI CS#  | 18<br>_GPIO19_ | 68<br>_GPIO1_  |            | This CS and the CS used for MU1->U3 communication (MU1.16, U3.1) are tied together with 200 ohms (R31, R201). Both CS are also pulled down with a 10K resistor (R8), so they are active by default when the board powers up.
 | 6  | SPI SCLK | 30<br>_ND2_    | 67<br>_GPIO0_  | 6<br>_CLK_ |
 
 # J6

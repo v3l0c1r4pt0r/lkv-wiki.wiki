@@ -7,4 +7,5 @@ Aimed to become toolkit for handling ITE firmware images. For now allows to unpa
 Set of small tools made by jhol to help reversing the device internals. Most important here is [SMAZ decoder](https://github.com/jhol/otl-lkv373a-tools/tree/master/smazdec) that is able to decompress SMAZ blob with no errors.
 # [objdump port for encoder CPU](https://github.com/v3l0c1r4pt0r/binutils-gdb-lkv373a)
 Legacy port of objdump to LKV373A (now identified as OpenRISC 1000). Not maintained.
-# [radare2 plugin for OpenRISC 1000 architecture](https://github.com/v3l0c1r4pt0r/radare2-or1k)
+# [radare2-or1k](https://github.com/v3l0c1r4pt0r/radare2-or1k)
+radare2 plugin for OpenRISC 1000 architecture. Allows reversing some parts of firmware (second half is ARM code).

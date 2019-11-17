@@ -9,6 +9,8 @@
 | 5  | SPI CS#  | 18<br>_GPIO19_ | 68<br>_GPIO1_  |            | This CS and the CS used for MU1->U3 communication (MU1.16, U3.1) are tied together with 200 ohms (R31, R201). Both CS are also pulled down with a 10K resistor (R8), so they are active by default when the board powers up.
 | 6  | SPI SCLK | 30<br>_ND2_    | 67<br>_GPIO0_  | 6<br>_CLK_ |
 
+![SPI connections](https://raw.githubusercontent.com/v3l0c1r4pt0r/lkv-wiki/aa111c905d9ea68a90abc5a266b6dd540c08930c/media/JgNdIPA.png?token=AFOV4LITeWncuR0D34DOx45XuNdLi5A3ks5ZoGEPwA%3D%3D)
+
 # J6
 
 | No | Connection

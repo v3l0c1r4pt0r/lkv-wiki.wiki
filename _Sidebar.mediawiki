@@ -13,7 +13,7 @@
 ## [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Encoder-firmware Encoder]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA SMEDIA]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ SMAZ]
-# [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware Hardware]
+# Hardware
 ## Devices
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
 ## ITE SoC

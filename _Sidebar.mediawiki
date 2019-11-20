@@ -14,6 +14,8 @@
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA SMEDIA]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ SMAZ]
 # [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Hardware Hardware]
+## Devices
+### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
 ## ITE SoC
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919H IT9919-H]
 ### IT9079

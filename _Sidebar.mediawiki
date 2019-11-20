@@ -15,7 +15,9 @@
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ SMAZ]
 # Hardware
 ## Devices
-### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
+### Lenkeng
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
+### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ezcap ezcap]
 ## ITE SoC
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919H IT9919-H]
 ### IT9079

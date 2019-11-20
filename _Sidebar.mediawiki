@@ -18,6 +18,14 @@
 ### Lenkeng
 #### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ezcap ezcap]
+#### ezcap 280/280H/285
+#### ezcap 280P/280HB/280PH
+#### ezcap 281/282
+#### ezcap 283/S
+#### ezcap 284
+#### ezcap 286
+#### ezcap 291
+#### ezcap 293
 ## ITE SoC
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919H IT9919-H]
 ### IT9079

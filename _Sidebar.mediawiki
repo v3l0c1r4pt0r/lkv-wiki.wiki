@@ -26,6 +26,8 @@
 #### ezcap 286
 #### ezcap 291
 #### ezcap 293
+### Hauppauge HD PVR Rocket
+### HW Grabber (?)
 ## ITE SoC
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919H IT9919-H]
 ### IT9079

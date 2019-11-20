@@ -27,7 +27,7 @@
 #### ezcap 291
 #### ezcap 293
 ### Hauppauge HD PVR Rocket
-### Dexatek DK8171?/DK8717-02?/Kaiser Baas KB03044
+### Dexatek DK8171?/DK8717-02?/Kaiser Baas KBA03044
 ## ITE SoC
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/IT9919H IT9919-H]
 ### IT9079

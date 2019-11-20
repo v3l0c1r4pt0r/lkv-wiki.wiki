@@ -1,0 +1,15 @@
+Many stand-alone HDMI encoders produced by EZCAP use the IT9919 chip stand-alone, without an application processor. These firmware files closely match the Lenkeng firmware, including the presence of the `SMEDIA02` and `SMAZ` chunks:
+
+* http://www.ezcap.com/cn/download/jedi.rar
+* http://www.ezcap.com/en/download/286_i30_no_splite_20171030.rar
+* http://www.ezcap.com/en/download/286_i30_splitte_20171030.rar
+* http://www.ezcap.com/en/download/ezcap293firmware.rar
+* http://www.ezcap.com/en/download/jedi_280%20NTFS%20no%20cut.rar
+* http://www.ezcap.com/en/download/jedi_280%20red%20board.rar
+* http://www.ezcap.com/en/download/jedi_284.rar
+* http://www.ezcap.com/en/download/jedi_2842.rar
+* http://www.ezcap.com/en/download/jedi_2842_20180327.rar
+* http://www.ezcap.com/en/download/jedi_2842_20180523.rar
+* http://www.ezcap.com/en/download/jedi_284_20171019.rar
+* http://www.ezcap.com/en/download/jedi_286.rar
+* http://www.ezcap.com/upfile/support/jedi_280P%20blue%20board.rar

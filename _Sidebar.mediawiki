@@ -17,6 +17,7 @@
 ## Devices
 ### Lenkeng
 #### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373 LKV373]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ezcap ezcap]
 #### ezcap 280/280H/285
 #### ezcap 280P/280HB/280PH

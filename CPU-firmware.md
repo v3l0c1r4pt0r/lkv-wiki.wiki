@@ -27,3 +27,7 @@ Firmware file is easily identifiable by magic string at its beginning - `ITEPKG`
 - filesystem:
   - webpages for embedded webserver
   - Jedi ROM in [SMEDIA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMEDIA)/[SMAZ](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/SMAZ) container. Contains code for some or1k core
+
+# SPI Flash
+
+After upgrade, first SMEDIA (0x0) blob is stored on U3 chip.

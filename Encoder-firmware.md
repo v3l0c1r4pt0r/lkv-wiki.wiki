@@ -41,4 +41,8 @@ Following source files are known to be present in firmware:
 
 # ISA
 
-Machine code format is described in [ISA](https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/Instruction-Set-Architecture) for the chip.
+Machine code present in *.bin firmware blob is for OpenRISC 1000 (or1k) core.
+
+# SPI Flash
+
+Most likely this is later stored on U4 chip.

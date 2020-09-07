@@ -13,3 +13,5 @@ radare2 plugin for OpenRISC 1000 architecture. Allows reversing some parts of fi
 For the LKV373 without A:
 # [lkv373-tools](https://github.com/kittennbfive/lkv373-tools)
 miscellaneous tools by kitten_nb_five
+# [free-373](https://github.com/kittennbfive/free-373)
+A beginning of an FOSS firmware for the 373 V2

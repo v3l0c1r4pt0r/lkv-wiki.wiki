@@ -16,6 +16,7 @@
 # Hardware
 ## Devices
 ### Lenkeng
+#### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A-4.0 LKV373A-4.0]
 #### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373A LKV373A]
 #### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/LKV373 LKV373]
 ### [https://github.com/v3l0c1r4pt0r/lkv-wiki/wiki/ezcap ezcap]
